@@ -1,0 +1,1 @@
+Open Wisdom Seeds is an initial collaboration repository for Open Wisdom to present and refine the vision, agreements, and protocols.
