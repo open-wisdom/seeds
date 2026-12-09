@@ -42,12 +42,12 @@ Around the commons:
 We begin simply, with this repository and evolve from here.
 
 # Principles:
-Sacred: We hold all life, our planet, ourselves, and each other with care and reverence.
-Secular: Existence is sacred and everyone belongs.
-Open: We share wisdom freely and invite everyone to help it grow.
-Free: There is no cost to join. Every teaching is given in the open
-Pragmatic: We orient to what works in our direct experience and in relationship.
-Syncretic: We honor tradition and science and practice their integration.
-Emergent: This takes shape through an ongoing process of participation.
+- **Sacred**: We hold all life, our planet, ourselves, and each other with care and reverence.
+- **Secular**: Existence is sacred and everyone belongs.
+- **Open**: We share wisdom freely and invite everyone to help it grow.
+- **Free**: There is no cost to join. Every teaching is given in the open
+- **Pragmatic**: We orient to what works in our direct experience and in relationship.
+- **Syncretic**: We honor tradition and science and practice their integration.
+- **Emergent**: This takes shape through an ongoing process of participation.
 
 Open Wisdom asks for your time, your presence, your creative energy, offering something significant in return: belonging to a worldwide community dedicated to individual and relational development for the flourishing of humanity and our more-than-human world.
