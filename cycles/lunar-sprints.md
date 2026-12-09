@@ -12,7 +12,7 @@ Before Open Wisdom, [Nicolas Campbell](../about.md) helped run sprints like thes
 
 ![The moon through one lunar cycle](../img/moon.gif)
 
-Lunar Sprints apply that pattern to a wisdom commons, and they follow the moon. At the new moon we gather, and anyone can offer an idea to steward for the cycle: a practice to explore, a map to draw, a teaching to write up. Small circles form around the ideas that draw people. Through the waxing moon, circles create together. At the full moon, the whole community gathers to share and celebrate what each circle made. Through the waning moon, circles tend: they reflect, release, and write what they learned into the commons. Then the moon turns and a new cycle begins.
+Lunar Sprints apply that pattern to a wisdom commons. At the new moon we gather, and anyone can offer an idea to steward for the cycle: a practice to explore, a map to draw, a teaching to write up. Small circles form around the ideas that draw people. Through the waxing moon, circles create together. At the full moon, the whole community gathers to share and celebrate what each circle made. Through the waning moon, circles tend: they reflect, release, and write what they learned into the commons. Then the moon turns and a new cycle begins.
 
 Each cycle evolves the commons, and the friendships formed along the way are its deepest fruit.
 
