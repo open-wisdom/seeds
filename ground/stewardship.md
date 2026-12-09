@@ -1,4 +1,4 @@
-# Stewardship and Friendship
+# Stewardship and friendship
 
 Open Wisdom belongs to all of us. Each of us holds it in trust for those who come after.
 
@@ -15,10 +15,7 @@ Open Wisdom belongs to all of us. Each of us holds it in trust for those who com
 
 Peter Block defines stewardship as accountability without control. Robert Greenleaf's test of servant leadership is: do the people served grow wiser, freer and more able to serve?
 
-![Nicolas Campbell, steward of Open Wisdom](../sources/img/Nicolas.png)
-I'm Nicolas Campbell, founder and steward of Open Wisdom. For over a decade I built open source software for nonprofits, and for most of my adult life I've dedicated myself to Buddhist and relational practices. Open Wisdom brings those streams together. I hold this role in service, representing the will of our community through ongoing attunement and accountability.
+Nicolas Campbell is the founding steward of Open Wisdom. [About Nicolas](../about.md)
 
-_"Never forget, we scarcely call these things our own."_
-- Clan Campbell motto
 ---
-[Home](../README.md) · [Agreements](agreements.md) · [Commons](../sources/commons.md) · [Open](../sources/open.md)
+[Home](../README.md) · [Agreements](agreements.md) · [Commons](../sources/commons.md) · [Open](../sources/open.md) · [About](../about.md)

@@ -1,0 +1,19 @@
+name: Rebuild the site
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Ask open-wisdom.github.io to rebuild
+        env:
+          GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "SITE_DISPATCH_TOKEN is not set; the site rebuilds on its daily schedule."
+            exit 0
+          fi
+          gh api repos/open-wisdom/open-wisdom.github.io/dispatches -f event_type=seeds-updated

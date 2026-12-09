@@ -4,10 +4,10 @@ In the book _Open Revolution_, Rufus Pollock argues that the digital age demands
 
 Information is _non-rival_ - one person’s use does not reduce another’s — and therefore society should treat information (knowledge, data, software, culture) as a commons rather than private property. The book proposes a new framework for governing information that is neither fully proprietary nor fully free, called the Open model, designed to unlock innovation, equity, and prosperity in the digital age.
 
-# The Problem: Our rules for knowledge are broken
+## The problem: our rules for knowledge are broken
 Traditional copyright and intellectual property assume information is rival and scarce, treating it like physical property. These laws create artificial scarcity, e.g., paywalls, DRM, constraints on remixing, and monopolistic control. In the digital era, copying information is nearly costless, and scarcity is imposed rather than natural. The result is that innovation slows, inequality increases, and the benefits of digital abundance are captured by a few large players (major platforms, publishers, etc.).
 
-# Information as a Public Good
+## Information as a public good
 Society prospers when information is shared, because:
 - It reduces duplication
 - It accelerates creativity
@@ -15,14 +15,14 @@ Society prospers when information is shared, because:
 
 Pollock compares information to infrastructure (roads, clean air) that should be available to everyone.
 
-3. The Open Model
+## The Open model
 A new economic framework that preserves incentives for creators without locking down the commons.
 Key principles:
 - _Open Access_: Anyone can use, share, and build upon information.
 - _Compensation Without Monopoly_: Creators are rewarded through mechanisms other than exclusive ownership.
 - _Shared Digital Infrastructure_: Knowledge is treated as a public good like roads or libraries.
 
-4. The Solution: Open Licensing + New Funding Mechanisms
+## The solution: open licensing + new funding mechanisms
 Pollock suggests replacing monopoly-based IP rights with a mix of:
 - Open licensing
     - Creative Commons–style licenses
@@ -35,22 +35,25 @@ Pollock suggests replacing monopoly-based IP rights with a mix of:
     - Platform-based revenue distribution where platforms distribute funds proportional to engagement (but without restricting access)
     - Grants, prizes, and patronage
 
-5. Benefits of the Open Approach
-Societal
+## Benefits of the Open approach
+
+### Societal
 - More innovation
 - More equitable access to knowledge
 - Increased cultural richness
 - Lower barriers to education and entrepreneurship
-Economic
+
+### Economic
 - Lower transaction costs
 - More competition
 - Faster technological transfers
-Individual creators
+
+### Individual creators
 - More ways to get compensated
 - Larger potential audience
 - No exploitation by platform monopolies
 
-6. A Vision for a Post-IP World
+## A vision for a post-IP world
 Open Revolution imagines a future where:
 - Knowledge is a global commons
 - Creativity grows rapidly because people remix and build freely

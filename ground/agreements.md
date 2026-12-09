@@ -1,7 +1,8 @@
+# Agreements
 
 Participation and belonging to Open Wisdom are not contingent on accepting any belief or creed. At the same time, foundational agreements are necessary for the safety, wellbeing, and flourishing of our community.
 
-How can we _do_ together while without forgetting how to _be_ together
+How can we _do_ together without forgetting how to _be_ together
 
 Relational agreements
 - We belong. Despite difference everyone is welcome as they are.
@@ -11,7 +12,7 @@ Relational agreements
 - We welcome what surfaces. As safety grows, grief and old pain come up. That's part of the process.
 - We repair. Intimacy brings conflict, and repair deepens relationship.
 - We self care. Join in, step back, and return when you're ready.
-- We are needed. Agree to paricipate in a [lunar sprint](/cycles/lunar-sprints.md) only if you plan to be at each session and let people know ahead of time when you can't.
+- We are needed. Agree to participate in a [lunar sprint](/cycles/lunar-sprints.md) only if you plan to be at each session and let people know ahead of time when you can't.
 - We evolve. We learn, change, and grow together.
 
 Whole-community calls are gathered into the commons. By joining whole community calls you consent to being recorded and for those recordings to be made freely available.

@@ -1,4 +1,4 @@
-Elinor Ostrom's research on the commons
+# Elinor Ostrom's research on the commons
 
 In 1968 Garrett Hardin argued that shared resources are always overused (the "tragedy of the commons"), so they must be privatized or run by the state. Ostrom studied real communities around the world: Swiss alpine meadows, Japanese village forests, Spanish irrigation courts, Philippine irrigation societies, Maine lobster fisheries. Many had governed shared resources well for centuries. She won the 2009 Nobel Prize in Economics for this work.
 
