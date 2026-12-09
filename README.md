@@ -1,6 +1,6 @@
 Open Wisdom is a global community dedicated to collaboratively building an open source wisdom commons. We gather in friendship around natural cycles to relate and create, developing and offering our gifts to each other and our world.
 
-This vision repository is a living document meant to be evolved and refined together before inviting in the public. The seeds we plant in this process will profoundly shape the community and its impact on the world; I ask for your care and reverence in helping me craft the most beautiful intentions.
+This vision is a living document meant to be evolved and refined together before inviting in the public. The seeds we plant in this process will profoundly shape the community and its impact on the world; I ask for your care and reverence in helping me craft the most beautiful intentions.
 
 # Responding to crisis
 Our accelerating collective crises share a root cause: a lost sense of intimacy and belonging with each other and the living world due to multigenerational trauma.
