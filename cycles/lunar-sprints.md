@@ -1,6 +1,6 @@
 # Lunar Sprints
 
-Lunar Sprints are an integration of open source community sprints and the ancient practice of gathering around and honoring natural cycles.
+Lunar Sprints are an integration of open source community sprints and the ancient practice of honoring and gathering around natural cycles.
 
 ## Open source community sprints
 
