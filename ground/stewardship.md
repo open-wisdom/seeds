@@ -1,4 +1,4 @@
-# Stewardship and friendship
+# Stewardship
 
 Open Wisdom belongs to all of us. Each of us holds it in trust for those who come after.
 
@@ -6,7 +6,7 @@ Open Wisdom belongs to all of us. Each of us holds it in trust for those who com
 
 *Authority from attunement.* A steward's authority comes from sensing the field and saying what they sense. We test it together, and it stays accountable to the people it serves.
 
-*The power of friendship.* We teach and learn as friends, and friendship is the path and the fruit.
+*The power of friendship.* We teach and learn as friends. Friendship is the path and the fruit.
 "The old model is the lord. The new model is the friend." — Dr. John Churchill.
 
 *Tending the commons.* Each lunar cycle we learn together and evolve the commons. Our agreements are few, made by the people who keep them, and revised as we grow.
@@ -16,6 +16,3 @@ Open Wisdom belongs to all of us. Each of us holds it in trust for those who com
 Peter Block defines stewardship as accountability without control. Robert Greenleaf's test of servant leadership is: do the people served grow wiser, freer and more able to serve?
 
 Nicolas Campbell is the founding steward of Open Wisdom. [About Nicolas](../about.md)
-
----
-[Home](../README.md) · [Agreements](agreements.md) · [Commons](../sources/commons.md) · [Open](../sources/open.md) · [About](../about.md)

@@ -20,6 +20,3 @@ Small circles are protected space, and what's shared there leaves only when ever
 Every circle holds the core agreements and adds its own at its first meeting. A grief circle and a software development circle will need different agreements.
 Anyone can propose a change to an agreement. We make room for proposals and adopt them when no one objects.
 We each care for the field. When something feels off, anyone can name it, and naming it is a gift.
-
----
-[Home](../README.md) · [Rituals](rituals.md) · [Stewardship](stewardship.md) · [Lunar Sprints](../cycles/lunar-sprints.md)

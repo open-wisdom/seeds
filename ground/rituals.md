@@ -12,6 +12,3 @@ This is merely a potential shape of the ritual; cohering around an ideal ritual 
 - *Opening*: Explore our shared intention, together or in self organized small groups.
 - *Harvesting*: Integration, agreements, next steps.
 - *Closing*: Appreciation and gratitude, end on time.
-
----
-[Home](../README.md) · [Agreements](agreements.md) · [Lunar Sprints](../cycles/lunar-sprints.md)

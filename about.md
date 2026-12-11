@@ -8,6 +8,3 @@ I write about Open Wisdom at [openwisdom.substack.com](https://openwisdom.substa
 
 > _"Never forget, we scarcely call these things our own."_
 > — Clan Campbell motto
-
----
-[Home](README.md) · [Stewardship](ground/stewardship.md) · [Lunar Sprints](cycles/lunar-sprints.md)

@@ -3,7 +3,7 @@ Open Wisdom is a global community dedicated to collaboratively building an open 
 This vision is a living document meant to be evolved and refined together before inviting in the public. The seeds we plant in this process will profoundly shape the community and its impact on the world; I ask for your care and reverence in helping me craft the most beautiful intentions.
 
 # Responding to crisis
-Our accelerating collective crises share a root cause: a lost sense of intimacy and belonging with each other and the living world due to multigenerational trauma.
+Our accelerating collective crises share a root cause: a lost sense of intimacy and belonging with each other and the living world.
 
 The wisdom each of us needs for our healing and evolution exists, distributed across many lineages, traditions, and modalities; most of that wisdom remains out of reach to those that need it most. It sits within religious dogma, spread out in books, journals, or expensive courses. Pragmatic spiritual seekers face an enormous range of options and struggle to find what fits their needs, developmental stage, and temperament. 
 
@@ -38,16 +38,3 @@ We begin simply and evolve through our iterative ritual relational process.
 - **Emergent**: This takes shape through an ongoing process of participation.
 
 Open Wisdom asks for your time, your presence, your creative energy, offering something significant in return: belonging to a worldwide community dedicated to individual and relational development for the flourishing of humanity and our more-than-human world.
-
-# Explore
-
-- [Lunar Sprints](cycles/lunar-sprints.md): how we gather and create with the moon
-- **Ground**: how we are together
-  - [Agreements](ground/agreements.md)
-  - [Rituals](ground/rituals.md)
-  - [Stewardship and friendship](ground/stewardship.md)
-  - [AI](ground/ai.md)
-- **Sources**: what we draw on
-  - [Commons](sources/commons.md)
-  - [Open](sources/open.md)
-- [About](about.md): Nicolas, founding steward

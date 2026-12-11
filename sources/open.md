@@ -59,6 +59,3 @@ Open Revolution imagines a future where:
 - Creativity grows rapidly because people remix and build freely
 - Society compensates creators directly without restricting access
 - Monopolistic tech platforms are weakened because they no longer control information flows
-
----
-[Home](../README.md) · [Commons](commons.md) · [Stewardship](../ground/stewardship.md)

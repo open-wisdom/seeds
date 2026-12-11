@@ -18,6 +18,3 @@ Main lessons:
 - Trust and reciprocity hold it together. Face-to-face conversations, reputation, and seeing others contribute let cooperation grow. Rules imposed from outside can erode the trust in a community.
 - Polycentric governance. Many overlapping centres of decision, each at its own scale, cope with complexity better than a single centre.
 - Knowledge is a commons too. With Charlotte Hess, in Understanding Knowledge as a Commons (2007), Ostrom showed that [knowledge is non-rival](/sources/open.md) but still needs care. It can be enclosed behind paywalls, it can lose quality, and it can be neglected when nobody tends it. Knowledge commons need the same things physical commons do: belonging, shared rules, and stewards.
-
----
-[Home](../README.md) · [Open](open.md) · [Stewardship](../ground/stewardship.md) · [Agreements](../ground/agreements.md)
