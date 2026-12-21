@@ -3,13 +3,13 @@ Open Wisdom is a global community dedicated to collaboratively building an open 
 This vision is a living document meant to be evolved and refined together before inviting in the public. The seeds we plant in this process will profoundly shape the community and its impact on the world; I ask for your care and reverence in helping me craft the most beautiful intentions.
 
 # Responding to crisis
-Our accelerating collective crises share a root cause: a lost sense of intimacy and belonging with each other and the living world.
+Our accelerating collective crises share a root cause: the lost sense of intimacy and belonging with each other and the living world.
 
 The wisdom each of us needs for our healing and evolution exists, distributed across many lineages, traditions, and modalities; most of that wisdom remains out of reach to those that need it most. It sits within religious dogma, spread out in books, journals, or expensive courses. Pragmatic spiritual seekers face an enormous range of options and struggle to find what fits their needs, developmental stage, and temperament. 
 
 Traditions develop in their own cultural and cosmological bubble without the open exchange and peer challenge that helps science and philosophy evolve. Teachers spend their energy on things orthogonal to sharing their deepest gifts: marketing, fundraising, managing organizations, often alone at the top of a hierarchy with little support or honest feedback.
 
-What's missing is a community where transformative wisdom can be found, learned, shared, practiced together, and evolved. That is what Open Wisdom is becoming. Together we aim to love the truth, ourselves, and each other and participate in that becoming.
+Open Wisdom is a community where people transform themselves and the world together, with the open wisdom commons serving as both the accumulated memory and the evolving instrument of that transformation.
 
 # What we're building
 
