@@ -13,8 +13,6 @@ Open Wisdom belongs to all of us. Each of us holds it in trust for those who com
 
 *Planting for others.* We plant seeds whose fruit others will gather and enjoy. Every steward prepares someone to carry the form on, so Open Wisdom has a life of its own.
 
-Stewardship vs Source
-
 Peter Block defines stewardship as accountability without control. Robert Greenleaf's test of servant leadership is: do the people served grow wiser, freer and more able to serve?
 
 Nicolas Campbell is the founding steward of Open Wisdom. [About Nicolas](../about.md)

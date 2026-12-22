@@ -1,6 +1,6 @@
-# Rituals
+# Ritual
 
-Ritual is the beating heart of Open Wisdom. Ritual creates the sacred container in which we can remember our belonging and heal our wounds of separateness. Each gathering follows an evolving ritual form aimed at facilitating the harmony and communion of the relational field. Open Wisdom evolves organically from that field.
+Ritual is the beating heart of Open Wisdom. Ritual creates the sacred container in which we can remember our belonging and heal the wound of separateness. Each gathering follows an evolving ritual form aimed at facilitating the harmony and communion of the relational field. Open Wisdom evolves organically from that field.
 
 This is merely a potential shape of the ritual; cohering around an ideal ritual form for Open Wisdom is of utmost importance in this endeavor and where I most need the help of wise friends.
 
